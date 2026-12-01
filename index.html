@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scripture by Heart – Bible Memory for iPhone</title>
+<meta name="description" content="Scripture by Heart helps you memorize Bible verses and passages through games that go from easy to hard, one verse at a time.">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --ink: #2b2620;
+    --muted: #6b6257;
+    --accent: #7a4e2d;
+    --accent-soft: #efe4d6;
+    --card: #ffffff;
+    --line: #e6ddd1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 20px 0; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: bold; color: var(--accent); text-decoration: none; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+
+  .hero { text-align: center; padding: 64px 0 48px; }
+  .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 0 0 12px; line-height: 1.15; }
+  .hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 560px; margin: 0 auto 32px; }
+  .btn {
+    display: inline-block; background: var(--ink); color: #fff; text-decoration: none;
+    padding: 14px 28px; border-radius: 12px; font-weight: 600;
+  }
+  .btn.soon { background: var(--accent-soft); color: var(--accent); cursor: default; }
+
+  .verse {
+    margin: 0 auto; max-width: 600px; text-align: center;
+    font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.15rem; color: var(--accent);
+    padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  }
+  .verse cite { display: block; font-style: normal; font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
+
+  section { padding: 56px 0; }
+  section h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.8rem; text-align: center; margin: 0 0 32px; }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .feature h3 { margin: 0 0 8px; font-size: 1.1rem; }
+  .feature p { margin: 0; color: var(--muted); }
+
+  .steps { counter-reset: step; max-width: 600px; margin: 0 auto; padding: 0; list-style: none; }
+  .steps li { position: relative; padding: 0 0 24px 56px; }
+  .steps li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: bold;
+  }
+  .steps strong { display: block; }
+  .steps span { color: var(--muted); }
+
+  .support { text-align: center; background: var(--accent-soft); border-radius: 20px; padding: 40px 24px; }
+  .support p { margin: 0 0 8px; }
+  .support a { color: var(--accent); font-weight: 600; }
+
+  footer { padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: 0.9rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">Scripture by Heart</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#support">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <h1>Hide God's Word<br>in your heart.</h1>
+      <p class="lead">Scripture by Heart helps you memorize Bible verses and passages through simple games that go from easy to hard, one verse at a time.</p>
+      <!-- Replace this with your App Store link once the app is live:
+           <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXX">Download on the App Store</a> -->
+      <span class="btn soon">Coming soon to iPhone</span>
+    </div>
+
+    <blockquote class="verse">
+      "Thy word have I hid in mine heart, that I might not sin against thee."
+      <cite>Psalm 119:11 (KJV)</cite>
+    </blockquote>
+
+    <section id="features">
+      <h2>Built for memorizing, not just reading</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>A path for every verse</h3>
+          <p>Each verse has its own map of games that starts easy and gets harder until you know it by heart.</p>
+        </div>
+        <div class="feature">
+          <h3>Fill in the blank</h3>
+          <p>Recall missing words to build the verse piece by piece.</p>
+        </div>
+        <div class="feature">
+          <h3>Type it from memory</h3>
+          <p>Prove you've got it by typing the whole verse without looking.</p>
+        </div>
+        <div class="feature">
+          <h3>Save your verses</h3>
+          <p>Keep a list of the verses that matter to you and study only those when you want to focus.</p>
+        </div>
+        <div class="feature">
+          <h3>Memorized verses</h3>
+          <p>Verses you've mastered move to their own section and come back for review less often, so they stay fresh.</p>
+        </div>
+        <div class="feature">
+          <h3>Whole passages</h3>
+          <p>Go beyond single verses and memorize longer passages of Scripture.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Pick a verse</strong><span>Choose a verse or passage you want to learn.</span></li>
+        <li><strong>Play through the path</strong><span>Work through games that get a little harder each step.</span></li>
+        <li><strong>Master it</strong><span>Pass every game and the verse moves to your memorized collection.</span></li>
+        <li><strong>Keep it</strong><span>Quick reviews help you remember it for years to come.</span></li>
+      </ol>
+    </section>
+
+    <section id="support">
+      <div class="support">
+        <h2>Support</h2>
+        <p>Questions, feedback, or found a bug? We'd love to hear from you.</p>
+        <p><a href="mailto:support@scripturebyheartapp.com">support@scripturebyheartapp.com</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Scripture by Heart &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
