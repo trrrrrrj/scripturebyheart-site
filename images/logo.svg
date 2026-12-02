@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Scripture by Heart logo">
+<rect x="0" y="0" width="200" height="200" rx="44" fill="#1F2A44"/>
+<path d="M100 160 C60 132 36 108 36 82 C36 62 52 48 70 48 C84 48 94 56 100 66 C106 56 116 48 130 48 C148 48 164 62 164 82 C164 108 140 132 100 160 Z" fill="#FFFFFF"/>
+<path d="M100 66 L100 160" stroke="#1F2A44" stroke-width="3" stroke-linecap="round"/>
+<path d="M54 80 L88 80 M52 94 L90 94 M58 108 L90 108 M68 122 L90 122" stroke="#1F2A44" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round"/>
+<path d="M112 94 L148 94 M112 108 L142 108 M112 122 L132 122" stroke="#1F2A44" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round"/>
+<path d="M122 40 L138 40 L138 84 L130 77 L122 84 Z" fill="#E3A33B"/>
+</svg>
